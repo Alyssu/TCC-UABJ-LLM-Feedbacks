@@ -1,0 +1,5 @@
+avaliador;modelo;nota_utilidade;nota_clareza;nota_adequacao;nota_especificidade;nota_aprendizagem;nota_solucao;media_geral
+1;GPT-4o;3,2333;2,9667;4,1333;3,1333;2,6667;2,1333;3,2267
+1;Gemini 3.5 Flash;3,0667;2,6000;3,9333;2,8000;2,6000;2,7333;3,0000
+2;GPT-4o;3,8667;3,8333;4,0000;3,7667;3,6667;1,1333;3,8267
+2;Gemini 3.5 Flash;4,0333;4,2333;4,0667;3,9667;4,0333;1,1333;4,0667

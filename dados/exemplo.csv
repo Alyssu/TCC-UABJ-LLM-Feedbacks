@@ -1,0 +1,2 @@
+Enunciado da questão,Resposta do aluno
+Calcule a média aritmética de duas notas inteiras.,double media = (7 + 8) / 2;
